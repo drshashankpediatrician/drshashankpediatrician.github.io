@@ -139,6 +139,19 @@ a[id^="wa"].btn,.fab .w,.top nav a#wa5{background:#0f7a43!important;color:#fff!i
 @media (max-width:500px){.rate{font-size:.78rem;padding:7px 12px;white-space:nowrap}}
 #faq details{background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px}#faq summary{font-weight:700;cursor:pointer}
 .mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0;text-align:left}.mini div{background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:12px;font-size:.85rem;line-height:1.45}.mini p{margin:6px 0}.mini .stars{font-size:.8rem}
+body{overflow-x:clip}
+#faq,#visit,main footer{box-sizing:border-box;width:100vw;max-width:none;margin:0 0 0 calc(50% - 50vw);padding:56px max(20px,calc(50vw - 560px));border-radius:0}
+#faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;align-items:start;background:var(--panel)}
+#faq h2{grid-column:1/-1;text-align:center;margin:0 0 12px}#faq details{margin:0}
+#visit{background:#15304a;color:#fff;text-align:center}
+#visit h2,#visit p{color:#fff;margin-inline:auto;max-width:720px}
+#visit .btns{justify-content:center;margin-top:20px}
+main footer{background:#0e2236;color:#fff;padding-bottom:96px}
+main footer .panel{background:none;border:0;box-shadow:none;padding:0;border-radius:0}
+main footer h3,main footer p,main footer a{color:#fff}
+main footer .fcols{text-align:left}
+main .col:not(.hero):not(#faq):not(#visit){max-width:none;width:100%;box-sizing:border-box}
+@media (min-width:901px){#philosophy{text-align:center;max-width:860px!important;margin-inline:auto}.mini{grid-template-columns:repeat(3,1fr)}.mini div{font-size:1rem;padding:18px}}
 </style>
 </head>
 <body>
@@ -165,10 +178,19 @@ a[id^="wa"].btn,.fab .w,.top nav a#wa5{background:#0f7a43!important;color:#fff!i
   <div class="cards"><article class="card" tabindex="0" style="--c:#ffc43d"><div class="front"><div class="ic">🚨</div><h3>Pediatric Emergency</h3><p>Prompt care for sick children</p><small>Tap for details</small></div><div class="more"><h3>Pediatric Emergency</h3><ul><li>Quick assessment of fever, breathing trouble, fits, dehydration and injuries</li><li>Guided by warning signs, with clear next steps</li><li>For a life-threatening emergency, go to the nearest emergency department</li></ul></div></article><article class="card" tabindex="0" style="--c:#6fd3ac"><div class="front"><div class="ic">🩺</div><h3>PICU &amp; NICU Care</h3><p>Close monitoring for the sickest little ones</p><small>Tap for details</small></div><div class="more"><h3>PICU &amp; NICU Care</h3><ul><li>Care for newborns and children who need intensive monitoring</li><li>Support for premature and unwell babies</li><li>Parents kept informed at every step</li></ul></div></article><article class="card" tabindex="0" style="--c:#8fd0f7"><div class="front"><div class="ic">💉</div><h3>Vaccination &amp; Immunization</h3><p>Protection that keeps pace with growth</p><small>Tap for details</small></div><div class="more"><h3>Vaccination &amp; Immunization</h3><ul><li>Review of your child’s immunisation status</li><li>Age-appropriate vaccines and reminders</li><li>Questions about vaccines answered openly</li></ul></div></article><article class="card" tabindex="0" style="--c:#ff8fa6"><div class="front"><div class="ic">🧸</div><h3>General Pediatric Care</h3><p>For fever, cough, cold and everyday illness</p><small>Tap for details</small></div><div class="more"><h3>General Pediatric Care</h3><ul><li>Detailed history and head-to-toe examination</li><li>Fever, infections and common illnesses, with diagnosis and medicines explained</li><li>Tests only when there is a clinical reason</li></ul></div></article><article class="card" tabindex="0" style="--c:#c9b6ff"><div class="front"><div class="ic">🥣</div><h3>Feeding &amp; Nutrition</h3><p>From breastfeeding to a healthy plate</p><small>Tap for details</small></div><div class="more"><h3>Feeding &amp; Nutrition</h3><ul><li>Breastfeeding and complementary feeding guidance</li><li>Help with fussy eating and feeding difficulties</li><li>Checking for iron and vitamin deficiencies</li></ul></div></article><article class="card" tabindex="0" style="--c:#ffc43d"><div class="front"><div class="ic">📏</div><h3>Growth &amp; Development Assessment</h3><p>Tracking every milestone</p><small>Tap for details</small></div><div class="more"><h3>Growth &amp; Development Assessment</h3><ul><li>Weight and height progression at each visit</li><li>Speech, motor and social development</li><li>Early discussion of any concerns</li></ul></div></article><article class="card" tabindex="0" style="--c:#6fd3ac"><div class="front"><div class="ic">👶</div><h3>Newborn &amp; Infant Care</h3><p>A gentle start for the first months</p><small>Tap for details</small></div><div class="more"><h3>Newborn &amp; Infant Care</h3><ul><li>Newborn checks and feeding support, including jaundice and breathing concerns</li><li>Weight gain, sleep and routine care</li><li>Warning signs every new parent should know</li></ul></div></article><article class="card" tabindex="0" style="--c:#8fd0f7"><div class="front"><div class="ic">🫁</div><h3>Respiratory Care</h3><p>For cough, wheeze and breathing difficulty</p><small>Tap for details</small></div><div class="more"><h3>Respiratory Care</h3><ul><li>Assessment of cough, cold and chest problems</li><li>Clear advice on home care and when to return</li><li>Follow-up planned to your child’s recovery</li></ul></div></article><article class="card" tabindex="0" style="--c:#ff8fa6"><div class="front"><div class="ic">🌱</div><h3>Adolescent Health</h3><p>Support through the growing-up years</p><small>Tap for details</small></div><div class="more"><h3>Adolescent Health</h3><ul><li>Growth, puberty and nutrition concerns</li><li>Sleep, screen time and emotional well-being</li><li>A respectful space for teens to ask questions</li></ul></div></article><article class="card" tabindex="0" style="--c:#c9b6ff"><div class="front"><div class="ic">💬</div><h3>Parental Counselling</h3><p>Parents who understand feel confident</p><small>Tap for details</small></div><div class="more"><h3>Parental Counselling</h3><ul><li>Time to ask anything about your child’s health</li><li>Anticipatory guidance on what to expect next</li></ul></div></article></div>
 </section>
 
+<section class="col" id="reviews">
+  <div class="panel">
+    <span class="stars">★★★★★</span> <b>5.0 on Google</b> <span class="note">· 28 reviews</span>
+    <div id="rv"></div>
+    <p style="margin-top:16px"><div class="mini"><div><span class="stars">★★★★★</span><p>“He listened patiently to her symptoms and explained everything clearly to me after examining her.”</p><b>Sharan</b></div><div><span class="stars">★★★★★</span><p>“Dr. Shashank attended our child within 15min.”</p><b>Josna</b></div><div><span class="stars">★★★★★</span><p>“What truly stood out was his friendly approach towards children.”</p><b>Suman</b></div><div><span class="stars">★★★★★</span><p>“Explained everything we needed to know as parents.”</p><b>Shwetha</b></div><div><span class="stars">★★★★★</span><p>“They are incredibly reassuring, thorough, and always explain everything in a way that is easy to understand.”</p><b>Kishore</b></div><div><span class="stars">★★★★★</span><p>“Clear guidance on medications and follow-up steps.”</p><b>Chethan</b></div></div>
+  <p><a href="https://share.google/0nMNnFisdYPMeaETz" target="_blank" rel="noopener">See all on Google</a></p></p>
+  </div>
+</section>
+
 <section class="wide" style="padding-top:0">
   <div class="appt">
     <h2>Call for an appointment</h2>
-    <div><div class="t"><a class="p" href="tel:+917892222042">7892222042</a></div><p style="margin:8px 0 14px">Call or WhatsApp to book.</p></div>
+    <div><div class="t"><a class="p" href="tel:+917892222042">7892222042</a></div><p style="margin:8px 0 14px">Available 24 hours, by appointment. Call or WhatsApp to book.</p></div>
   </div>
 </section>
 
@@ -186,11 +208,6 @@ a[id^="wa"].btn,.fab .w,.top nav a#wa5{background:#0f7a43!important;color:#fff!i
       <p><b>Consultant Pediatrician &amp; Neonatologist</b><br>MBBS, MD (Pediatrics)<br>Vistara Hospital, Vijayanagar 2nd Stage, Mysuru</p>
     </div>
   </div>
-  <h2 style="margin-top:44px">Why choose Little Steps?</h2>
-  <div class="why">
-    <div style="--c:#ffc43d"><h3>We explain why</h3><p>Every diagnosis, medicine and test comes with a reason you can understand.</p></div>
-    <div style="--c:#6fd3ac"><h3>Medication safety</h3><p>We explain the strength, dose and volume in ml for your child’s medicine.</p></div>
-  </div>
 </section>
 
 <section id="pillars">
@@ -199,26 +216,6 @@ a[id^="wa"].btn,.fab .w,.top nav a#wa5{background:#0f7a43!important;color:#fff!i
   <div class="steps panel" style="margin-top:14px">
     <div class="list" id="list" role="tablist" aria-label="Eight pillars of care"></div>
     <div class="detail" id="detail" role="tabpanel" aria-live="polite"></div>
-  </div>
-</section>
-
-<section id="promise">
-  <div class="col"><h2>What every parent leaves with</h2></div>
-  <div class="promise">
-    <div><b>Understanding</b>Knowing what is happening to their child.</div>
-    <div><b>Confidence</b>Knowing why a diagnosis and treatment were chosen.</div>
-    <div><b>Clarity</b>Knowing exactly how to give medicines safely.</div>
-    <div><b>Preparedness</b>Knowing what to expect and which warning signs to watch for.</div>
-    <div><b>Support</b>Knowing where to ask questions and when to return.</div>
-  </div>
-</section>
-
-<section class="col" id="reviews">
-  <div class="panel">
-    <span class="stars">★★★★★</span> <b>5.0 on Google</b> <span class="note">· 28 reviews</span>
-    <div id="rv"></div>
-    <p style="margin-top:16px"><div class="mini"><div><span class="stars">★★★★★</span><p>“He listened patiently to her symptoms and explained everything clearly to me after examining her.”</p><b>Sharan</b></div><div><span class="stars">★★★★★</span><p>“Dr. Shashank attended our child within 15min.”</p><b>Josna</b></div><div><span class="stars">★★★★★</span><p>“What truly stood out was his friendly approach towards children.”</p><b>Suman</b></div><div><span class="stars">★★★★★</span><p>“Explained everything we needed to know as parents.”</p><b>Shwetha</b></div><div><span class="stars">★★★★★</span><p>“They are incredibly reassuring, thorough, and always explain everything in a way that is easy to understand.”</p><b>Kishore</b></div><div><span class="stars">★★★★★</span><p>“Clear guidance on medications and follow-up steps.”</p><b>Chethan</b></div></div>
-  <p><a href="https://share.google/0nMNnFisdYPMeaETz" target="_blank" rel="noopener">See all on Google</a></p></p>
   </div>
 </section>
 
@@ -234,7 +231,7 @@ a[id^="wa"].btn,.fab .w,.top nav a#wa5{background:#0f7a43!important;color:#fff!i
 
 <section class="col contact" id="visit">
   <h2>Visit the clinic</h2>
-  <p>Vistara Hospital, Vijayanagar 2nd Stage, Mysuru, Karnataka 570017. Consultations are by appointment.<br>Languages: Kannada, English, Hindi.</p>
+  <p>Vistara Hospital, Vijayanagar 2nd Stage, Mysuru, Karnataka 570017. <strong>Available 24 hours, by appointment.</strong><br>Languages: Kannada, English, Hindi.</p>
   <div class="btns">
     <a class="btn" id="wa2" href="https://wa.me/" target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.500L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path fill="currentColor" d="M9 7.500c.4 0 .6 0 .8.500l.8 2c.1.300-.5.900-.7 1.100.9 1.700 2.200 2.900 3.900 3.700.3-.3.8-1.100 1.100-1.100l2 1c.2.200 0 1.400-.8 2-.9.700-2.300.6-4 0-2.700-1.100-5-3.900-5.400-5.700-.3-1.500.6-2.900 1.200-3.300.3-.2.7-.2 1.100-.2z"/></svg>Message on WhatsApp</a>
     <a class="btn alt" href="tel:+917892222042">Call 7892222042</a>
@@ -251,7 +248,6 @@ a[id^="wa"].btn,.fab .w,.top nav a#wa5{background:#0f7a43!important;color:#fff!i
       <div><h3>Quick links</h3><a href="#services">Services</a><a href="#pillars">Our approach</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a></div>
     </div>
     <p class="big" style="margin-top:22px">Little steps. Healthier futures.</p>
-    <p class="note">In an emergency, go to the nearest emergency department. WhatsApp is for non-emergency questions and booking.</p>
   </div>
 </footer>
 </main>
